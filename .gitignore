@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.sqlite3
+*.db
+logs/*.log
+data/*.sqlite3
+capture.jsonl
+*.pcapng
+.DS_Store
+tcpdump3.pcap
+tcpdump4.pcap
+tcpdump5.pcap
+implementation.md
